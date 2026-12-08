@@ -1,4 +1,4 @@
-# Atelier 2 - Mesures de similarité et dissimilarité (Mall_Customers)
+# Mall Customers: Mesures de similarité et dissimilarité (Mall_Customers)
 
 ### Résultat du projet après exécution du code Python à l'aide de Jupyter :
 ![](imgs/1.png)
